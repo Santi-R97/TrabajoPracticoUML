@@ -1,0 +1,16 @@
+# Java / NetBeans
+nbproject/private/
+build/
+dist/
+nbbuild/
+nb-dist/
+*.class
+*.log
+
+# IDEs
+.idea/
+.vscode/
+
+# SO
+.DS_Store
+Thumbs.db

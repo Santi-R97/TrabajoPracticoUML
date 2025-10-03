@@ -1,0 +1,21 @@
+// Nombre: Rodriguez Santiago Gabriel
+package Actividad1;
+
+public class Foto {
+    private String imagen;   
+    private String formato;
+
+    // Constructor paquete-private para reforzar la composición (solo Pasaporte la crea)
+    Foto(String imagen, String formato) {
+        this.imagen = imagen;
+        this.formato = formato;
+    }
+
+    public String getImagen() { return imagen; }
+    public String getFormato() { return formato; }
+
+    @Override
+    public String toString() {
+        return "Foto{imagen='" + imagen + "', formato='" + formato + "'}";
+    }
+}
